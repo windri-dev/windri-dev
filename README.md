@@ -1,4 +1,4 @@
-# Windri (@windri-dev) 🚀
+# @windri-dev 🚀
 
 > **Senior Full-Stack Software Engineer & Distributed Systems Architect**  
 > 📍 Batam, Indonesia • 🌐 **[bio.wn-cdn.net/@windri](https://bio.wn-cdn.net/@windri)**
