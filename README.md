@@ -23,10 +23,4 @@ Semua tautan portofolio, demo proyek langsung, dan kontak resmi terpusat di:
 * **Autonomous AI**: Autonomous AI Agents Orchestration, Multi-LLM REST Integration (OpenAI, DeepSeek, Groq, Ollama)
 
 ---
-
-### 📦 Proyek Unggulan
-* **[BioLink Platform](https://github.com/windri-dev/biolink)**: Platform link-in-bio modern dengan kartu bento, asisten percakapan AI 24/7, vCard native, dan analitik real-time. (Live: [bio.wn-cdn.net](https://bio.wn-cdn.net))
-* **[SHOPPE E-Commerce](https://github.com/windri-dev/SHOPPE)**: Staging butik e-commerce interaktif dengan checkout responsif.
-
----
 📫 **Kontak Langsung**: Kunjungi **[bio.wn-cdn.net/@windri](https://bio.wn-cdn.net/@windri)** untuk jalur komunikasi resmi & Telegram.
